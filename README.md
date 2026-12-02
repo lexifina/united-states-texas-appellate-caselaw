@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Texas
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Texas, United States, which global-law reads at `united-states/texas-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Texas, United States, which global-law reads at `united-states/texas/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Texas in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 148,092 decisions from 1876-01-01 to the end of the source (S.W.2d, S.W.3d, S.W., Tex. Civ. App., Tex. Ct. App., Willson, White & W., Posey, Tex., Tex. L. R.).
